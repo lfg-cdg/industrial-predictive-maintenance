@@ -1,3 +1,5 @@
+-- Альтернатива df.to_sql
+-- Создание таблицы
 CREATE TABLE predictive_maintenance (
 udi INTEGER,
 product_id VARCHAR(10),
